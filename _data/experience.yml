@@ -1,4 +1,30 @@
 - layout: left
+  company: Oracle International
+  link: oracle.com
+  job_title: Lead Principal Core Infrastrucure Engineer (IC5)
+  dates: September 2024 - Present
+  quote: >
+   Oracle Cloud Infrastrucutre
+  description: | # this will include new lines to allow paragraphs
+    Lead Principal Core Infrastrucure Engineer and Security Champion
+
+    Working indepently across the Copmpuite Orginization and beyond. Conculting on projects as and Identity and Access Control Subjecty Matter Expert.
+
+    Improving code review quaility with CARE, an SME based review system written in python and markdown that only pulls in the SME reviewers it needs.
+- layout: left
+  company: Oracle International
+  link: oracle.com
+  job_title: Principal Software Engineer (IC4)
+  dates: April 2020 - August 2024
+  quote: >
+   Oracle Cloud Infrastrucutre
+  description: | # this will include new lines to allow paragraphs
+    Principal Software Engineer on the OCI Compute team.
+
+    Leveraging Dropwizard, Java, Containers and linux along with Atlassian services I lead development of Compute Cre APIs and workflows.
+
+    I was tasked with leading key security changes and developing custom features for key customers on ticght timelines often measured in days.
+- layout: left
   company: Lexmark International
   link: lexmark.com
   job_title: Senior aprolSoftware Engineer
