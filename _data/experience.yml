@@ -1,6 +1,6 @@
 - layout: left
   company: Oracle International
-  link: oracle.com
+  link: https://oracle.com
   job_title: Lead Principal Core Infrastrucure Engineer (IC5)
   dates: September 2024 - Present
   quote: >
@@ -13,7 +13,7 @@
     Improving code review quaility with CARE, an SME based review system written in python and markdown that only pulls in the SME reviewers it needs.
 - layout: left
   company: Oracle International
-  link: oracle.com
+  link: https://oracle.com
   job_title: Principal Software Engineer (IC4)
   dates: April 2020 - August 2024
   quote: >
@@ -26,7 +26,7 @@
     I was tasked with leading key security changes and developing custom features for key customers on ticght timelines often measured in days.
 - layout: left
   company: Lexmark International
-  link: lexmark.com
+  link: https://lexmark.com
   job_title: Senior aprolSoftware Engineer
   dates: May 2012 - April 2020
   quote: >
@@ -39,7 +39,7 @@
     Optimizing and enhancing existing Cloud Analytics platform to enhance scalability, reliability and performance.
 - layout: left
   company: Adecco Tecnhical
-  link: www.adeccousa.com
+  link: https://www.adeccousa.com
   job_title: Firmware Engineer
   dates:  June 2010 - May 2012
   quote: >
@@ -48,7 +48,7 @@
     Developed graphical user interface for touch screen printers using AcionScript(ECMAScript) and C++
 - layout: left
   company: Center for Visualization and Virtual Environments
-  link: vis.uky.edu
+  link: https://vis.uky.edu
   job_title: Research Associate
   dates: May 2007 - May 2010
   quote: >
@@ -59,7 +59,7 @@
     Developed tools around A.V.A. in C++, and Python/OpenGl
 - layout: left
   company: University of Kentucky
-  link: uky.edu
+  link: https://uky.edu
   job_title: Research Assistant
   dates: January 2007 - May 2007
   quote: >
@@ -68,7 +68,7 @@
     Research work updating national wildfire prediction software in Fortran 77
 - layout: left
   company: University of Kentucky
-  link: uky.edu
+  link: https://uky.edu
   job_title: Teaching Assitant
   dates: Spring and Fall term 2006
   quote: >
