@@ -4,59 +4,59 @@
   job_title: Lead Principal Core Infrastructure Engineer (IC5)
   dates: September 2024 - Present
   quote: >
-   Oracle Cloud Infrastrucutre
+   Oracle Cloud Infrastructure
   description: | # this will include new lines to allow paragraphs
     Lead Principal Core Infrastructure Engineer and Security Champion
 
-    Working indepently across the Copmpuite Orginization and beyond. Conculting on projects as and Identity and Access Control Subjecty Matter Expert.
+    Working independently across the Compute Organization and beyond. Consulting on projects as an Identity and Access Control Subject Matter Expert.
 
-    Improving code review quaility with CARE, an SME based review system written in python and markdown that only pulls in the SME reviewers it needs.
+    Improving code review quality with CARE, an SME-based review system written in Python and markdown that only pulls in the SME reviewers it needs.
 - layout: left
   company: Oracle International
   link: https://oracle.com
   job_title: Principal Software Engineer (IC4)
   dates: April 2020 - August 2024
   quote: >
-   Oracle Cloud Infrastrucutre
+   Oracle Cloud Infrastructure
   description: | # this will include new lines to allow paragraphs
     Principal Software Engineer on the OCI Compute team.
 
-    Leveraging Dropwizard, Java, Containers and linux along with Atlassian services I lead development of Compute Cre APIs and workflows.
+    Leveraging Dropwizard, Java, containers and Linux along with Atlassian services, I lead development of Compute Core APIs and workflows.
 
-    I was tasked with leading key security changes and developing custom features for key customers on ticght timelines often measured in days.
+    I was tasked with leading key security changes and developing custom features for key customers on tight timelines often measured in days.
 - layout: left
   company: Lexmark International
   link: https://lexmark.com
-  job_title: Senior aprolSoftware Engineer
+  job_title: Senior Software Engineer
   dates: May 2012 - April 2020
   quote: >
    OEM Printer Manufacturer
   description: | # this will include new lines to allow paragraphs
-    Cloud Solutions Developer creating complex restful applications using a microservices architecture.
+    Cloud Solutions Developer creating complex RESTful applications using a microservices architecture.
 
-    Leveraging Spring Boot, Java, and Kotlin along with AWS services and K8S I was a member of the team that successfuly rewrote our marquee cloud solution in 1 year.
+    Leveraging Spring Boot, Java, and Kotlin along with AWS services and K8S, I was a member of the team that successfully rewrote our marquee cloud solution in 1 year.
 
-    Optimizing and enhancing existing Cloud Analytics platform to enhance scalability, reliability and performance.
+    Optimizing and enhancing the existing Cloud Analytics platform to improve scalability, reliability and performance.
 - layout: left
-  company: Adecco Tecnhical
+  company: Adecco Technical
   link: https://www.adeccousa.com
   job_title: Firmware Engineer
   dates:  June 2010 - May 2012
   quote: >
    Technology staffing company
   description: | # this will include new lines to allow paragraphs
-    Developed graphical user interface for touch screen printers using AcionScript(ECMAScript) and C++
+    Developed a graphical user interface for touch screen printers using ActionScript (ECMAScript) and C++
 - layout: left
   company: Center for Visualization and Virtual Environments
   link: https://vis.uky.edu
   job_title: Research Associate
   dates: May 2007 - May 2010
   quote: >
-   Colaborative Research Center for Computer Science
+   Collaborative Research Center for Computer Science
   description: | # this will include new lines to allow paragraphs
     Developed A.V.A. Ambient Virtual Assistant (think early Alexa)
     
-    Developed tools around A.V.A. in C++, and Python/OpenGl
+    Developed tools around A.V.A. in C++ and Python/OpenGL
 - layout: left
   company: University of Kentucky
   link: https://uky.edu
@@ -69,7 +69,7 @@
 - layout: left
   company: University of Kentucky
   link: https://uky.edu
-  job_title: Teaching Assitant
+  job_title: Teaching Assistant
   dates: Spring and Fall term 2006
   quote: >
    Largest Public University in Kentucky

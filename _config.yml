@@ -25,9 +25,9 @@ linkedin_username: charles-maynard-302a728
 about_profile_image: images/profile.png
 about_content: | # this will include new lines to allow paragraphs
   Hi, my name is Mark and I'm a Senior Software Engineer.
-  I spend my days developing core infrastrucure applications powering cloud data centers leveraging Agentic coding.
+  I spend my days developing core infrastructure applications powering cloud data centers, leveraging agentic coding.
 
-  I am most skilled in: <mark>Software Engineering</mark>, <mark>Architecture</mark>, and <mark>API security and Access Control</mark>
+  I am most skilled in: <mark>Software Engineering</mark>, <mark>Architecture</mark>, and <mark>API Security and Access Control</mark>
 
 # Projects Section
 # projects_title: Projects
@@ -41,7 +41,7 @@ about_content: | # this will include new lines to allow paragraphs
 # More Section
 # more_title: A Little More About Me
 more_content: | # this will include new lines to allow paragraphs
-  Alongside my interests in software engineering and architecture some of my other interests and hobbies are:
+  Alongside my interests in software engineering and architecture, some of my other interests and hobbies are:
    - Playing Guitar and Ukulele
    - Watching Sports
    - Playing with the kids
