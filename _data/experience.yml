@@ -8,7 +8,7 @@
   description: | # this will include new lines to allow paragraphs
     Security Champion and Identity and Access Control subject matter expert, working independently across the Compute organization and beyond.
 
-    Improving code review quality with CARE, a Python- and Markdown-based SME review system that pulls in only the reviewers a change needs. Used daily by 70+ engineers.
+    Improving code review quality with CARE, an SME review system built with Python and Markdown that pulls in only the reviewers a change needs. Used daily by 70+ engineers.
 
     Reviewing and guiding high-performance code that scales the OCI Compute Control Plane to manage state for very large instance fleets within a single Availability Domain.
 
