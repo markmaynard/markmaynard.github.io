@@ -31,7 +31,7 @@
 
     I was tasked with leading key security changes and developing custom features for key customers, including over a dozen Fortune 100 companies, on tight timelines often measured in days.
 
-    Responsible for mitigating the AttachMe cross-tenant volume vulnerability that Wiz publicly disclosed in 2022.
+    Responsible for mitigating the AttachMe cross-tenant volume vulnerability that Wiz publicly disclosed in 2022, with the fix deployed across all regions and realms in under 24 hours.
 - layout: left
   company: Lexmark International
   link: https://lexmark.com
