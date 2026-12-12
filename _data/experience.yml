@@ -29,7 +29,7 @@
 
     Leveraging Dropwizard, Java, containers and Linux along with Atlassian services, I led development of Compute Core APIs and workflows that nearly every internal and external OCI customer relies on.
 
-    I was tasked with leading key security changes and developing custom features for key customers, including large enterprise and Fortune 100 customers, on tight timelines often measured in days.
+    I was tasked with leading key security changes and developing custom features for key customers, including Fortune 100 companies and some of the world's largest technology companies, on tight timelines often measured in days.
 
     Responsible for mitigating the AttachMe cross-tenant volume vulnerability that Wiz publicly disclosed in 2022, with the fix deployed to all OCI customers within 24 hours.
 - layout: left
