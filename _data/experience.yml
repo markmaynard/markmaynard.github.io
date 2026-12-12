@@ -10,9 +10,13 @@
 
     Working independently across the Compute Organization and beyond. Consulting on projects as an Identity and Access Control Subject Matter Expert.
 
-    Improving code review quality with CARE, an SME-based review system written in Python and Markdown that only pulls in the SME reviewers it needs.
+    Improving code review quality with CARE, an SME-based review system written in Python and Markdown that only pulls in the SME reviewers it needs. CARE is used daily by 70+ engineers.
 
-    Reviewing high-performance code for scaling the OCI Compute Control Plane.
+    Reviewing and guiding high-performance code that scales the OCI Compute Control Plane to manage state for over 300K compute instances in a single Availability Domain.
+
+    Advising all teams under the Compute and GPU control planes (10+ teams, 100+ engineers) and consulting with other organizations. Presented a brown bag on Cross Tenancy Authorization to 800+ attendees.
+
+    Handling multiple critical CVEs each year as Security Champion.
 - layout: left
   company: Oracle International
   link: https://oracle.com
@@ -23,9 +27,11 @@
   description: | # this will include new lines to allow paragraphs
     Principal Software Engineer on the OCI Compute team.
 
-    Leveraging Dropwizard, Java, containers and Linux along with Atlassian services, I led development of Compute Core APIs and workflows.
+    Leveraging Dropwizard, Java, containers and Linux along with Atlassian services, I led development of Compute Core APIs and workflows that nearly every internal and external OCI customer relies on.
 
-    I was tasked with leading key security changes and developing custom features for key customers on tight timelines often measured in days.
+    I was tasked with leading key security changes and developing custom features for key customers, including over a dozen Fortune 100 companies, on tight timelines often measured in days.
+
+    Responsible for mitigating the AttachMe cross-tenant volume vulnerability that Wiz publicly disclosed in 2022.
 - layout: left
   company: Lexmark International
   link: https://lexmark.com
@@ -38,7 +44,7 @@
 
     Leveraging Spring Boot, Java, and Kotlin along with AWS services and Kubernetes, I was a member of the team that successfully rewrote our marquee cloud solution in 1 year.
 
-    Optimized and enhanced the existing Cloud Analytics platform to improve scalability, reliability and performance.
+    Moved the Cloud Analytics platform from a custom query engine to fixed queries on a star-schema data warehouse in PostgreSQL with planned vacuuming, cutting data-intensive page loads from tens of seconds to under half a second.
 
     Championed and led the move of the Print Release application from Groovy to Kotlin, advocating for Kotlin's type safety. A four-engineer team completed the port over about eight months, starting roughly six months before Google announced support for Kotlin.
 
