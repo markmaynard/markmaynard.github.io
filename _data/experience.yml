@@ -10,7 +10,9 @@
 
     Working independently across the Compute Organization and beyond. Consulting on projects as an Identity and Access Control Subject Matter Expert.
 
-    Improving code review quality with CARE, an SME-based review system written in Python and markdown that only pulls in the SME reviewers it needs.
+    Improving code review quality with CARE, an SME-based review system written in Python and Markdown that only pulls in the SME reviewers it needs.
+
+    Reviewing high-performance code for scaling the OCI Compute Control Plane.
 - layout: left
   company: Oracle International
   link: https://oracle.com
@@ -21,7 +23,7 @@
   description: | # this will include new lines to allow paragraphs
     Principal Software Engineer on the OCI Compute team.
 
-    Leveraging Dropwizard, Java, containers and Linux along with Atlassian services, I lead development of Compute Core APIs and workflows.
+    Leveraging Dropwizard, Java, containers and Linux along with Atlassian services, I led development of Compute Core APIs and workflows.
 
     I was tasked with leading key security changes and developing custom features for key customers on tight timelines often measured in days.
 - layout: left
@@ -34,13 +36,13 @@
   description: | # this will include new lines to allow paragraphs
     Cloud Solutions Developer creating complex RESTful applications using a microservices architecture.
 
-    Leveraging Spring Boot, Java, and Kotlin along with AWS services and K8S, I was a member of the team that successfully rewrote our marquee cloud solution in 1 year.
+    Leveraging Spring Boot, Java, and Kotlin along with AWS services and Kubernetes, I was a member of the team that successfully rewrote our marquee cloud solution in 1 year.
+
+    Optimized and enhanced the existing Cloud Analytics platform to improve scalability, reliability and performance.
 
     Moved the Print Release application from Groovy to Kotlin about six months before Google adopted Kotlin.
 
-    Later served as a technical editor for O'Reilly's Kotlin Cookbook.
-
-    Optimizing and enhancing the existing Cloud Analytics platform to improve scalability, reliability and performance.
+    Later served as a technical editor for O'Reilly's [*Kotlin Cookbook*](https://www.oreilly.com/library/view/kotlin-cookbook/9781492046660/) (2019).
 - layout: left
   company: Adecco Technical
   link: https://www.adeccousa.com

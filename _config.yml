@@ -4,7 +4,7 @@ favicon: images/favicon.ico
 
 # Personal info
 name: Charles Mark Maynard
-title: Senior Software Engineer
+title: Lead Principal Core Infrastructure Engineer
 email: cmaynard@gmail.com
 website: github.com/markmaynard
 
@@ -24,10 +24,14 @@ linkedin_username: charles-maynard-302a728
 # about_title: About Me
 about_profile_image: images/profile.png
 about_content: | # this will include new lines to allow paragraphs
-  Hi, my name is Mark and I'm a Senior Software Engineer.
+  Hi, my name is Mark and I'm a Lead Principal Core Infrastructure Engineer.
   I spend my days developing core infrastructure applications powering cloud data centers, leveraging agentic coding.
 
   I am most skilled in: <mark>Software Engineering</mark>, <mark>Architecture</mark>, and <mark>API Security and Access Control</mark>
+
+  **Languages:** Java, Python | **Frameworks:** Dropwizard, Spring | **Also:** Linux, SQL, Kubernetes
+
+  [Download my resume (PDF)](/Mark-Maynard-Resume.pdf)
 
 # Projects Section
 # projects_title: Projects
