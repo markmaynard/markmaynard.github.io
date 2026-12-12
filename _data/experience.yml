@@ -6,17 +6,15 @@
   quote: >
    Oracle Cloud Infrastructure
   description: | # this will include new lines to allow paragraphs
-    Lead Principal Core Infrastructure Engineer and Security Champion
+    Security Champion and Identity and Access Control subject matter expert, working independently across the Compute organization and beyond.
 
-    Working independently across the Compute Organization and beyond. Consulting on projects as an Identity and Access Control Subject Matter Expert.
+    Improving code review quality with CARE, a Python- and Markdown-based SME review system that pulls in only the reviewers a change needs. Used daily by 70+ engineers.
 
-    Improving code review quality with CARE, an SME-based review system written in Python and Markdown that only pulls in the SME reviewers it needs. CARE is used daily by 70+ engineers.
+    Reviewing and guiding high-performance code that scales the OCI Compute Control Plane to manage state for very large instance fleets within a single Availability Domain.
 
-    Reviewing and guiding high-performance code that scales the OCI Compute Control Plane to manage state for very large fleets of compute instances within a single Availability Domain.
+    Advising 10+ teams (100+ engineers) across the Compute and GPU control planes and consulting for other organizations. Presented a Cross Tenancy Authorization brown bag to 800+ attendees.
 
-    Advising all teams under the Compute and GPU control planes (10+ teams, 100+ engineers) and consulting with other organizations. Presented a brown bag on Cross Tenancy Authorization to 800+ attendees.
-
-    Handling multiple critical CVEs each year as Security Champion.
+    Handling multiple critical CVEs each year.
 - layout: left
   company: Oracle International
   link: https://oracle.com
@@ -25,13 +23,11 @@
   quote: >
    Oracle Cloud Infrastructure
   description: | # this will include new lines to allow paragraphs
-    Principal Software Engineer on the OCI Compute team.
+    Led development of the Compute Core APIs and workflows that nearly every internal and external OCI customer relies on, including technology and AI leaders that Oracle publicly lists as OCI customers, using Dropwizard, Java, containers and Linux.
 
-    Leveraging Dropwizard, Java, containers and Linux along with Atlassian services, I led development of Compute Core APIs and workflows that nearly every internal and external OCI customer relies on, including technology and AI leaders that Oracle publicly lists as OCI customers.
+    Led key security changes and built custom features for key customers, including Fortune 100 and large technology companies, on timelines often measured in days.
 
-    I was tasked with leading key security changes and developing custom features for key customers, including Fortune 100 companies and some of the world's largest technology companies, on tight timelines often measured in days.
-
-    Responsible for mitigating the AttachMe cross-tenant volume vulnerability that Wiz publicly disclosed in 2022, with the fix deployed to all OCI customers within 24 hours.
+    Mitigated the AttachMe cross-tenant volume vulnerability that Wiz disclosed in 2022, deploying the fix to all OCI customers within 24 hours.
 - layout: left
   company: Lexmark International
   link: https://lexmark.com
@@ -40,15 +36,15 @@
   quote: >
    OEM Printer Manufacturer
   description: | # this will include new lines to allow paragraphs
-    Cloud Solutions Developer creating complex RESTful applications using a microservices architecture.
+    Built complex RESTful microservices applications as a Cloud Solutions Developer.
 
-    Leveraging Spring Boot, Java, and Kotlin along with AWS services and Kubernetes, I was a member of the team that successfully rewrote our marquee cloud solution in 1 year.
+    Member of the team that rewrote our marquee cloud solution in one year using Spring Boot, Java, Kotlin, AWS and Kubernetes.
 
-    Moved the Cloud Analytics platform from a custom query engine to fixed queries on a star-schema data warehouse in PostgreSQL with planned vacuuming, cutting data-intensive page loads from tens of seconds to under half a second.
+    Replaced the Cloud Analytics custom query engine with fixed queries on a star-schema PostgreSQL warehouse and planned vacuuming, cutting data-heavy page loads from tens of seconds to under half a second.
 
-    Championed and led the move of the Print Release application from Groovy to Kotlin, advocating for Kotlin's type safety. A four-engineer team completed the port over about eight months, starting roughly six months before Google announced support for Kotlin.
+    Championed Kotlin's type safety and led the Print Release port from Groovy to Kotlin: four engineers, about eight months, starting roughly six months before Google announced Kotlin support.
 
-    Worked with a Kotlin consultant we brought in, who authored O'Reilly's [*Kotlin Cookbook*](https://www.oreilly.com/library/view/kotlin-cookbook/9781492046660/) (2019); I later served as its technical editor.
+    Worked with our Kotlin consultant, author of O'Reilly's [*Kotlin Cookbook*](https://www.oreilly.com/library/view/kotlin-cookbook/9781492046660/) (2019), and later served as its technical editor.
 - layout: left
   company: Adecco Technical
   link: https://www.adeccousa.com
@@ -57,7 +53,7 @@
   quote: >
    Technology staffing company
   description: | # this will include new lines to allow paragraphs
-    Developed a graphical user interface for touch screen printers using ActionScript (ECMAScript) and C++
+    Built touch screen printer GUIs in ActionScript (ECMAScript) and C++
 - layout: left
   company: Center for Visualization and Virtual Environments
   link: https://vis.uky.edu
@@ -66,9 +62,7 @@
   quote: >
    Collaborative Research Center for Computer Science
   description: | # this will include new lines to allow paragraphs
-    Developed A.V.A. Ambient Virtual Assistant (think early Alexa)
-    
-    Developed tools around A.V.A. in C++ and Python/OpenGL
+    Developed A.V.A., the Ambient Virtual Assistant (think early Alexa), and its supporting tools in C++ and Python/OpenGL
 - layout: left
   company: University of Kentucky
   link: https://uky.edu
@@ -86,6 +80,4 @@
   quote: >
    Largest Public University in Kentucky
   description: | # this will include new lines to allow paragraphs
-    Lectured CS 221 for two sessions
-    
-    Ran labs for CS 215 in MS Visual C++
+    Lectured CS 221 for two sessions and ran CS 215 labs in MS Visual C++
